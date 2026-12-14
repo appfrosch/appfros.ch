@@ -12,6 +12,7 @@ Diese Datenschutzerklärung gilt für folgende Apps von Appfrosch (Andreas Seege
 | **[App-etizer](/de/work/app-etizer/)** | iOS, macOS | Nein |
 | **[WhosCookin](/de/work/whoscookin/)** | iOS | Ja, siehe [Werbung](#werbung) |
 | **[Mäxle!](/de/work/maexle/)** | iOS | Ja, siehe [Werbung](#werbung) |
+| **BikeMemo** | iOS | Nein |
 
 Apps, die hier nicht aufgeführt sind, haben eine eigene Datenschutzerklärung auf ihrer Seite.
 
@@ -22,6 +23,10 @@ Diese Apps sammeln keine persönlichen Daten über dich. Es gibt kein Tracking, 
 ## Deine Daten
 
 Alles, was du in diesen Apps erstellst (Dokumente, Namen, Gerichte, Pläne, Spieleinstellungen und so weiter), bleibt auf deinem Gerät. Wo eine App zwischen deinen Geräten synchronisiert (App-etizer, WhosCookin), geschieht das über **dein eigenes iCloud-Konto**. Ich habe keinen Zugriff auf diese Daten; für iCloud gilt die [Datenschutzrichtlinie von Apple](https://www.apple.com/legal/privacy/de-ww/).
+
+## Apple Health (BikeMemo)
+
+BikeMemo kann deine Radtrainings aus Apple Health lesen, wenn du es erlaubst, um zusammenzuzählen, wie weit jedes Fahrrad gefahren wurde. Die App liest nur und schreibt nie. Die Daten bleiben auf deinem Gerät und werden weder an mich noch an sonst jemanden übermittelt. Du kannst das jederzeit in der Health-App ausschalten.
 
 ## Feedback per E-Mail
 
@@ -43,7 +48,7 @@ In WhosCookin entfernt WhosCookin Plus die Werbung, in Mäxle! das Freischalten 
 
 ## TestFlight und App Store
 
-Wenn du eine App über TestFlight oder den App Store installierst, wickelt Apple den Download und gegebenenfalls den Kauf ab. Wenn du zustimmst, Absturzberichte, Diagnosedaten oder TestFlight-Feedback mit Entwicklern zu teilen, leitet Apple diese an mich weiter. Ich verwende sie nur, um Fehler zu beheben und die App zu verbessern. Du kannst das Teilen jederzeit in den Einstellungen deines Geräts ausschalten.
+Wenn du eine App über TestFlight oder den App Store installierst, wickelt Apple den Download und gegebenenfalls den Kauf ab. Das gilt auch für In-App-Käufe wie BikeMemo Pro; deine Zahlungsdaten sehe ich nie. Wenn du zustimmst, Absturzberichte, Diagnosedaten oder TestFlight-Feedback mit Entwicklern zu teilen, leitet Apple diese an mich weiter. Ich verwende sie nur, um Fehler zu beheben und die App zu verbessern. Du kannst das Teilen jederzeit in den Einstellungen deines Geräts ausschalten.
 
 ## Änderungen
 
@@ -53,4 +58,4 @@ Beginnt eine App, Werbung zu zeigen, oder wechselt sie den Werbedienst, wird die
 
 Fragen zum Datenschutz: [splash@appfros.ch](mailto:splash@appfros.ch)
 
-*Zuletzt aktualisiert: 7. November 2026*
+*Zuletzt aktualisiert: 14. Dezember 2026*

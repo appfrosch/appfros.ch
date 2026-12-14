@@ -12,6 +12,7 @@ This policy applies to the following apps by Appfrosch (Andreas Seeger):
 | **[App-etizer](/work/app-etizer/)** | iOS, macOS | No |
 | **[WhosCookin](/work/whoscookin/)** | iOS | Yes, see [Ads](#ads) |
 | **[Mäxle!](/work/maexle/)** | iOS | Yes, see [Ads](#ads) |
+| **BikeMemo** | iOS | No |
 
 If an app is not listed here, it has its own privacy policy on its page.
 
@@ -22,6 +23,10 @@ These apps do not collect any personal data about you. There is no tracking, no 
 ## Your data
 
 Everything you create in these apps (documents, names, meals, plans, game settings and so on) stays on your device. Where an app syncs between your devices (App-etizer, WhosCookin), it does so through **your own iCloud account**. I have no access to that data; Apple's [privacy policy](https://www.apple.com/legal/privacy/) applies to iCloud.
+
+## Apple Health (BikeMemo)
+
+BikeMemo can read your cycling workouts from Apple Health, if you allow it, to add up how far each bike has been ridden. It only reads, never writes. The data stays on your device and is never sent to me or anyone else. You can turn this off at any time in the Health app.
 
 ## Feedback by email
 
@@ -43,7 +48,7 @@ In WhosCookin, WhosCookin Plus removes the ads. In Mäxle!, unlocking all four r
 
 ## TestFlight and the App Store
 
-When you install an app through TestFlight or the App Store, Apple handles the download and, if applicable, the purchase. If you agree to share crash reports, diagnostics or TestFlight feedback with developers, Apple passes them on to me. I use them only to fix bugs and improve the app. You can turn sharing off at any time in your device's settings.
+When you install an app through TestFlight or the App Store, Apple handles the download and, if applicable, the purchase. That includes in-app purchases such as BikeMemo Pro; I never see your payment details. If you agree to share crash reports, diagnostics or TestFlight feedback with developers, Apple passes them on to me. I use them only to fix bugs and improve the app. You can turn sharing off at any time in your device's settings.
 
 ## Changes to this policy
 
@@ -53,4 +58,4 @@ When an app starts showing ads or switches to a different ad service, this page 
 
 Questions about privacy: [splash@appfros.ch](mailto:splash@appfros.ch)
 
-*Last updated: November 7, 2026*
+*Last updated: December 14, 2026*
