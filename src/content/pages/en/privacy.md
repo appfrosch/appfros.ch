@@ -8,11 +8,11 @@ This policy applies to the following apps by Appfrosch (Andreas Seeger):
 
 | App | Platform | Ads |
 | --- | --- | --- |
-| **[nash](/work/nash/)** | macOS | No |
 | **[App-etizer](/work/app-etizer/)** | iOS, macOS | No |
-| **[WhosCookin](/work/whoscookin/)** | iOS | Yes, see [Ads](#ads) |
-| **[Mäxle!](/work/maexle/)** | iOS | Yes, see [Ads](#ads) |
 | **[BikeMemo](/work/bikememo/)** | iOS | Yes, see [Ads](#ads) |
+| **[Mäxle!](/work/maexle/)** | iOS | Yes, see [Ads](#ads) |
+| **[nash](/work/nash/)** | macOS | No |
+| **[WhosCookin](/work/whoscookin/)** | iOS | Yes, see [Ads](#ads) |
 
 If an app is not listed here, it has its own privacy policy on its page.
 

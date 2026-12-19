@@ -8,11 +8,11 @@ Diese Datenschutzerklärung gilt für folgende Apps von Appfrosch (Andreas Seege
 
 | App | Plattform | Werbung |
 | --- | --- | --- |
-| **[nash](/de/work/nash/)** | macOS | Nein |
 | **[App-etizer](/de/work/app-etizer/)** | iOS, macOS | Nein |
-| **[WhosCookin](/de/work/whoscookin/)** | iOS | Ja, siehe [Werbung](#werbung) |
-| **[Mäxle!](/de/work/maexle/)** | iOS | Ja, siehe [Werbung](#werbung) |
 | **[BikeMemo](/de/work/bikememo/)** | iOS | Ja, siehe [Werbung](#werbung) |
+| **[Mäxle!](/de/work/maexle/)** | iOS | Ja, siehe [Werbung](#werbung) |
+| **[nash](/de/work/nash/)** | macOS | Nein |
+| **[WhosCookin](/de/work/whoscookin/)** | iOS | Ja, siehe [Werbung](#werbung) |
 
 Apps, die hier nicht aufgeführt sind, haben eine eigene Datenschutzerklärung auf ihrer Seite.
 
