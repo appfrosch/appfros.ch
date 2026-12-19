@@ -8,11 +8,11 @@ Diese Datenschutzerklärung gilt für folgende Apps von Appfrosch (Andreas Seege
 
 | App | Plattform | Werbung |
 | --- | --- | --- |
-| **[nash](/de/work/nash/)** | macOS | Nein |
 | **[App-etizer](/de/work/app-etizer/)** | iOS, macOS | Nein |
-| **[WhosCookin](/de/work/whoscookin/)** | iOS | Ja, siehe [Werbung](#werbung) |
+| **[BikeMemo](/de/work/bikememo/)** | iOS | Ja, siehe [Werbung](#werbung) |
 | **[Mäxle!](/de/work/maexle/)** | iOS | Ja, siehe [Werbung](#werbung) |
-| **BikeMemo** | iOS | Nein |
+| **[nash](/de/work/nash/)** | macOS | Nein |
+| **[WhosCookin](/de/work/whoscookin/)** | iOS | Ja, siehe [Werbung](#werbung) |
 
 Apps, die hier nicht aufgeführt sind, haben eine eigene Datenschutzerklärung auf ihrer Seite.
 
@@ -38,13 +38,13 @@ Neben deinem Text enthält der Entwurf technische Angaben: App-Version, Gerätem
 
 Dieser Abschnitt gilt nur für die oben mit Werbung markierten Apps. Die Werbung besteht aus kleinen Bannern für andere Apps. Sie erhält nie, was du in der App erstellst, und verfolgt weder dich noch dein Gerät über Apps oder Websites hinweg. Sie kommen von Kickstart Exchange.
 
-### Kickstart Exchange (WhosCookin, Mäxle!)
+### Kickstart Exchange (WhosCookin, Mäxle!, BikeMemo)
 
 [Kickstart Exchange](https://exchange.kickstart.tools) ordnet Werbung Apps zu, nicht Personen. Um eine Anzeige auszuwählen und zu zählen, erhält der Dienst nur Angaben zur App: welche App das Banner zeigt, ihre Version, die Plattform und das App-Store-Land. Ausserdem prüft er bei Apple, ob die App echt installiert wurde, ohne etwas zu speichern, das dich oder dein Gerät erkennbar macht. Aufzeichnungen darüber, welche Anzeigen gezeigt oder angetippt wurden, werden etwa 30 Tage aufbewahrt und lassen keine Rückschlüsse auf einzelne Personen zu. Einzelheiten stehen in der [Datenschutzerklärung von Kickstart Exchange](https://exchange.kickstart.tools/privacy).
 
 ### Werbung entfernen
 
-In WhosCookin entfernt WhosCookin Plus die Werbung, in Mäxle! das Freischalten aller vier Regelvarianten, einzeln oder im Paket. Käufe wickelt vollständig Apple ab; deine Zahlungsdaten sehe ich nie.
+In WhosCookin entfernt WhosCookin Plus die Werbung, in BikeMemo BikeMemo Pro, in Mäxle! das Freischalten aller vier Regelvarianten, einzeln oder im Paket. Käufe wickelt vollständig Apple ab; deine Zahlungsdaten sehe ich nie.
 
 ## TestFlight und App Store
 
